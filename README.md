@@ -1,6 +1,6 @@
-## Ingeniero Civil Eléctrico con intereses en las áreas de sistemas eléctricos de potencia, accionamientos eléctricos, generación distribuida y análisis de datos.
+Ingeniero Civil Eléctrico con intereses en las áreas de sistemas eléctricos de potencia, accionamientos eléctricos, generación distribuida y análisis de datos.
 
-## Responsable, con habilidades analíticas y resolución de problemas, aprendizaje autónomo y disposición para el aprendizaje. Manejo de distintos software de análisis y lenguajes de programación como son MATLAB, PowerBI, AutoCAD, Excel, Python y C++.
+Responsable, con habilidades analíticas y resolución de problemas, aprendizaje autónomo y disposición para el aprendizaje. Manejo de distintos software de análisis y lenguajes de programación como son MATLAB, PowerBI, AutoCAD, Excel, Python y C++.
 
 <!--
 **LeoLemusS/LeoLemusS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
